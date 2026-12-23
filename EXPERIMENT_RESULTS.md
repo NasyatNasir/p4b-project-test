@@ -28,3 +28,6 @@ This is a preliminary research result and does not establish clinical diagnostic
 Place the downloaded dataset under `archive/COVID-19_Radiography_Dataset` and run
 `python prepare_data.py` with an empty `data` folder, then `python train.py --data data`.
 Keep raw images and model weights local.
+
+# RESULTS 
+The ResNet50 and SVM model achieved a validation accuracy of 94.21% and a test accuracy of 94.75% using 2,268 chest X-ray images. The macro F1-score was 93.70%. The model classified COVID-19, normal and viral pneumonia images. These preliminary results require further validation because patient overlap and image source differences may affect performance.
